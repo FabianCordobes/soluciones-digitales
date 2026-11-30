@@ -376,3 +376,20 @@ summary:focus-visible {
     font-size: 52px;
   }
 }
+
+
+@media (max-width: 760px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .visual-stage {
+    height: 380px;
+  }
+
+  .core {
+    width: min(205px, 52vw);
+  }
+}
